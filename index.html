@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rahma Boutique World</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <div class="logo">
+    <img src="logo.png" alt="Rahma Boutique World Logo" />
+  </div>
+  <nav>
+    <ul>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#cart">Cart (<span id="cart-count">0</span>)</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Welcome to Rahma Boutique World</h1>
+    <p>Elegant Burqas & Stylish Hijabs for Every Occasion</p>
+  </section>
+
+  <section id="products" class="products-grid">
+    <!-- Products will be inserted here by JS -->
+  </section>
+
+  <section id="cart" class="cart-section">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <div class="cart-total">Total: ₹<span id="cart-total">0</span></div>
+    <button id="checkout-btn">Checkout</button>
+  </section>
+
+  <section id="checkout-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>Checkout</h2>
+      <form id="checkout-form">
+        <label>
+          Name:
+          <input type="text" required name="name" />
+        </label>
+        <label>
+          Email:
+          <input type="email" required name="email" />
+        </label>
+        <label>
+          Address:
+          <textarea required name="address"></textarea>
+        </label>
+        <button type="submit">Place Order</button>
+        <button type="button" id="close-modal">Cancel</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Rahma Boutique World. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
